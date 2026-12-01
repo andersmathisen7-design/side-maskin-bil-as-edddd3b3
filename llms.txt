@@ -1,0 +1,15 @@
+# Maskin & Bil AS
+
+- Bransje: Reparasjon og vedlikehold av motorvogner
+- Sted: Marnardal
+- E-post: post@masbil.no
+- Telefon: 38 28 72 12
+
+## Tjenester
+
+- Reparasjon: Noe som ikke virker som det skal? Vi tar reparasjoner på bil og andre motorvogner.
+- Vedlikehold og service: Jevnlig vedlikehold hjelper kjøretøyet å holde seg i god stand.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
